@@ -33,3 +33,7 @@ node_modules/
 
 # QA scratch archives (git archive copies per commit)
 /qa/
+
+# Orca creates the skill links per machine when the bot is registered
+/.agents/skills
+/.claude/skills
